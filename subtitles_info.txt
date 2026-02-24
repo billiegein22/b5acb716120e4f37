@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Yasuke S01E02 1080p HD NF WEB-DL Dual Audio [Eng DD5.1-Jap 5.1] MSubs {Hindi-Eng}
+
+Language: eng
+Title: [CC]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/b87b8895aa038ead7918602cc340b976.ass
+Filename: c0c014ea67e487e8_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Subtitle 2
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/25713cc0b4d7d513da0e09064fe965aa.ass
+Filename: d6f14e30ffe52caf_hin_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Subtitle 3
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/4ca1eacc1a8ef60db604c07d18a28f92.ass
+Filename: 82853bb4537efa0a_eng_2.ass
+
+--------------------------------------------------------------------------------
+

@@ -1,0 +1,385 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:24.79,0:00:25.83,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:00:26.83,0:00:27.66,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:00:30.00,0:00:32.92,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:00:34.76,0:00:36.76,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:43.64,0:00:44.85,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:00:44.93,0:00:46.60,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:50.69,0:00:52.23,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:01:13.17,0:01:15.09,Default,,0,0,0,,["Black Gold" by Flying Lotus playing]
+Dialogue: 0,0:01:15.17,0:01:18.63,Default,,0,0,0,,♪ Brought in a world ♪
+Dialogue: 0,0:01:19.30,0:01:24.81,Default,,0,0,0,,♪ World so brand new\NEndless possibilities ♪
+Dialogue: 0,0:01:26.10,0:01:29.98,Default,,0,0,0,,♪ A whole new identity ♪
+Dialogue: 0,0:01:30.48,0:01:32.73,Default,,0,0,0,,♪ Can't you see? ♪
+Dialogue: 0,0:01:33.48,0:01:37.32,Default,,0,0,0,,♪ Black gold of the sun ♪
+Dialogue: 0,0:01:37.40,0:01:40.07,Default,,0,0,0,,♪ Open up your eyes ♪
+Dialogue: 0,0:01:40.16,0:01:42.75,Default,,0,0,0,,♪ Open up your heart ♪
+Dialogue: 0,0:01:42.83,0:01:45.67,Default,,0,0,0,,♪ And feel the sunshine ♪
+Dialogue: 0,0:01:45.74,0:01:48.08,Default,,0,0,0,,♪ Black diamond ♪
+Dialogue: 0,0:01:48.58,0:01:51.25,Default,,0,0,0,,♪ I just want to be ♪
+Dialogue: 0,0:01:51.33,0:01:54.00,Default,,0,0,0,,♪ Where I'm supposed to be ♪
+Dialogue: 0,0:01:55.05,0:01:57.68,Default,,0,0,0,,♪ And that's right here with you ♪
+Dialogue: 0,0:02:09.56,0:02:14.27,Default,,0,0,0,,♪ Don't mistake my kindness for weakness ♪
+Dialogue: 0,0:02:14.36,0:02:17.03,Default,,0,0,0,,♪ 'Cause I'm strong, you see ♪
+Dialogue: 0,0:02:17.11,0:02:20.07,Default,,0,0,0,,♪ Stronger than you'll ever be ♪
+Dialogue: 0,0:02:22.03,0:02:24.45,Default,,0,0,0,,♪ Loyal to me ♪
+Dialogue: 0,0:02:24.53,0:02:27.37,Default,,0,0,0,,♪ Someone to call my friend ♪
+Dialogue: 0,0:02:27.45,0:02:30.29,Default,,0,0,0,,♪ Whenever you need me ♪
+Dialogue: 0,0:02:30.37,0:02:33.12,Default,,0,0,0,,♪ I'll be right here ♪
+Dialogue: 0,0:02:33.21,0:02:35.50,Default,,0,0,0,,♪ Love and loyalty ♪ 
+Dialogue: 0,0:02:36.00,0:02:38.59,Default,,0,0,0,,♪ Trust and honesty ♪
+Dialogue: 0,0:02:39.72,0:02:42.22,Default,,0,0,0,,♪ I'll never let go ♪
+Dialogue: 0,0:02:56.15,0:02:59.32,Default,,0,0,0,,[Nobunaga] Power armor mechs\Nwere the Mongols' advantage.
+Dialogue: 0,0:02:59.40,0:03:01.90,Default,,0,0,0,,It's how they conquered\Nthe Japanese settlements
+Dialogue: 0,0:03:01.99,0:03:03.49,Default,,0,0,0,,of Tsushima and Iki Islands.
+Dialogue: 0,0:03:03.57,0:03:05.20,Default,,0,0,0,,After we defeated them,
+Dialogue: 0,0:03:05.70,0:03:10.12,Default,,0,0,0,,we took this technological advancement\Nfor ourselves to strengthen our borders.
+Dialogue: 0,0:03:10.20,0:03:13.95,Default,,0,0,0,,-[deep, rhythmic drumbeats]\N-The ancestors say knowledge is power.
+Dialogue: 0,0:03:14.04,0:03:15.92,Default,,0,0,0,,I respectfully disagree.
+Dialogue: 0,0:03:16.00,0:03:17.88,Default,,0,0,0,,Power is power.
+Dialogue: 0,0:03:19.13,0:03:20.34,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:03:20.42,0:03:24.17,Default,,0,0,0,,[Nobunaga] A simple concept\Nmy son cannot seem to grasp.
+Dialogue: 0,0:03:25.05,0:03:30.22,Default,,0,0,0,,Nobukatsu's defeat to Hattori Hanzo\Nwill be told for generations to come.
+Dialogue: 0,0:03:30.31,0:03:32.48,Default,,0,0,0,,A mark my legacy cannot afford.
+Dialogue: 0,0:03:32.56,0:03:34.56,Default,,0,0,0,,[panting]
+Dialogue: 0,0:03:42.19,0:03:43.73,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:03:51.12,0:03:53.08,Default,,0,0,0,,[slow applause]
+Dialogue: 0,0:04:02.05,0:04:04.97,Default,,0,0,0,,[man] My lord,\Nwhat brings you to the training grounds?
+Dialogue: 0,0:04:05.05,0:04:07.64,Default,,0,0,0,,[Nobunaga] Our upcoming\Nparley with the Iga general.
+Dialogue: 0,0:04:07.72,0:04:10.14,Default,,0,0,0,,Yasuke and Natsumaru will accompany you.
+Dialogue: 0,0:04:11.43,0:04:14.35,Default,,0,0,0,,If I may, that would be a mistake.
+Dialogue: 0,0:04:14.94,0:04:17.86,Default,,0,0,0,,I fear the rest of society\Nwill not accept the… [hesitates]
+Dialogue: 0,0:04:17.94,0:04:20.11,Default,,0,0,0,,…liberties you've taken with our culture.
+Dialogue: 0,0:04:20.19,0:04:24.44,Default,,0,0,0,,Yasuke has proven to have\Na fine military mind in his own right.
+Dialogue: 0,0:04:24.53,0:04:27.20,Default,,0,0,0,,As good as you, perhaps even better.
+Dialogue: 0,0:04:27.82,0:04:31.62,Default,,0,0,0,,How can we ever progress\Nwhen our instinct is to recede?
+Dialogue: 0,0:04:31.70,0:04:36.25,Default,,0,0,0,,I want the Iga Clan to see a glimpse\Nof how bright our country's future can be.
+Dialogue: 0,0:04:36.33,0:04:37.25,Default,,0,0,0,,[Mitsuhide scoffs]
+Dialogue: 0,0:04:37.33,0:04:40.54,Default,,0,0,0,,My lord, if you continue\Nto add these outsiders to our ranks,
+Dialogue: 0,0:04:40.63,0:04:42.88,Default,,0,0,0,,your enemies will neither fear\Nnor respect us.
+Dialogue: 0,0:04:42.96,0:04:45.25,Default,,0,0,0,,Yasuke is not one of us.
+Dialogue: 0,0:04:45.34,0:04:47.63,Default,,0,0,0,,Our people will not accept him.
+Dialogue: 0,0:04:47.72,0:04:52.93,Default,,0,0,0,,I will soon represent the people,\Nand I will usher them into a new world.
+Dialogue: 0,0:04:54.47,0:04:55.64,Default,,0,0,0,,[scoffs]
+Dialogue: 0,0:05:05.69,0:05:07.44,Default,,0,0,0,,He really does not like me.
+Dialogue: 0,0:05:07.99,0:05:09.70,Default,,0,0,0,,Give Mitsuhide time.
+Dialogue: 0,0:05:09.78,0:05:13.12,Default,,0,0,0,,Nobunaga puts faith in you\Nhe does not show in others.
+Dialogue: 0,0:05:13.20,0:05:15.12,Default,,0,0,0,,That can rub some the wrong way.
+Dialogue: 0,0:05:15.20,0:05:17.41,Default,,0,0,0,,[chuckles] And how does it rub you?
+Dialogue: 0,0:05:17.50,0:05:22.67,Default,,0,0,0,,Nobunaga believes in the Onna Bugeisha.\NSo, you and I are alike.
+Dialogue: 0,0:05:23.21,0:05:24.05,Default,,0,0,0,,Huh.
+Dialogue: 0,0:05:26.09,0:05:27.51,Default,,0,0,0,,It's nothing.
+Dialogue: 0,0:05:28.09,0:05:30.43,Default,,0,0,0,,The seal from my family crest,
+Dialogue: 0,0:05:30.51,0:05:33.56,Default,,0,0,0,,given to me by my mother\Nand her mother before her.
+Dialogue: 0,0:05:33.64,0:05:34.93,Default,,0,0,0,,It's honorable.
+Dialogue: 0,0:05:35.02,0:05:38.23,Default,,0,0,0,,The past informs our future.\NIt shows who we are.
+Dialogue: 0,0:05:41.02,0:05:43.44,Default,,0,0,0,,[birds squawking]
+Dialogue: 0,0:05:51.28,0:05:53.70,Default,,0,0,0,,Did you find the child?
+Dialogue: 0,0:05:53.78,0:05:56.70,Default,,0,0,0,,We did. The woman who took her--
+Dialogue: 0,0:05:56.79,0:05:57.79,Default,,0,0,0,,[old man] Ichika.
+Dialogue: 0,0:05:58.58,0:05:59.71,Default,,0,0,0,,What of her?
+Dialogue: 0,0:05:59.79,0:06:02.38,Default,,0,0,0,,More trouble than expected.
+Dialogue: 0,0:06:02.46,0:06:04.92,Default,,0,0,0,,A boatsman who fought like a warrior.
+Dialogue: 0,0:06:05.00,0:06:07.17,Default,,0,0,0,,-A warrior?\N-[thrusters whooshing]
+Dialogue: 0,0:06:07.26,0:06:08.85,Default,,0,0,0,,-[robot] And…\N-[loud thud]
+Dialogue: 0,0:06:08.92,0:06:10.17,Default,,0,0,0,,…he is Black.
+Dialogue: 0,0:06:10.26,0:06:12.64,Default,,0,0,0,,Hm. Is he from the Benin Kingdom like you?
+Dialogue: 0,0:06:12.72,0:06:13.55,Default,,0,0,0,,Shut up.
+Dialogue: 0,0:06:13.64,0:06:15.60,Default,,0,0,0,,And he took down the four of you?
+Dialogue: 0,0:06:16.10,0:06:19.06,Default,,0,0,0,,Perhaps I should have bought\Nhis services instead.
+Dialogue: 0,0:06:19.14,0:06:21.98,Default,,0,0,0,,You didn't say the girl was powered.
+Dialogue: 0,0:06:22.06,0:06:23.90,Default,,0,0,0,,That will cost extra.
+Dialogue: 0,0:06:23.98,0:06:25.19,Default,,0,0,0,,[old man] Of course.
+Dialogue: 0,0:06:25.27,0:06:29.65,Default,,0,0,0,,He will provide\Nall that is required and earned.
+Dialogue: 0,0:06:30.86,0:06:32.07,Default,,0,0,0,,[robot] Who is "he"?
+Dialogue: 0,0:06:32.16,0:06:34.20,Default,,0,0,0,,The god he prays to.
+Dialogue: 0,0:06:40.21,0:06:41.67,Default,,0,0,0,,[breathing shakily]
+Dialogue: 0,0:06:41.75,0:06:43.71,Default,,0,0,0,,I told you everything, promise!
+Dialogue: 0,0:06:43.79,0:06:45.71,Default,,0,0,0,,I don't know anything.
+Dialogue: 0,0:06:45.79,0:06:48.21,Default,,0,0,0,,Shh. Sh, sh, sh, sh.
+Dialogue: 0,0:06:48.30,0:06:50.89,Default,,0,0,0,,It's okay, my child.
+Dialogue: 0,0:06:50.97,0:06:53.22,Default,,0,0,0,,You have nothing more to fear from me.
+Dialogue: 0,0:06:53.30,0:06:56.10,Default,,0,0,0,,But who is the Black boatsman?
+Dialogue: 0,0:06:56.60,0:06:59.73,Default,,0,0,0,,He stands in the way of your salvation.
+Dialogue: 0,0:07:00.52,0:07:02.65,Default,,0,0,0,,[shakily] He-- He fishes by the river.
+Dialogue: 0,0:07:02.73,0:07:05.40,Default,,0,0,0,,Sometimes he drinks\Nat the bar by the village.
+Dialogue: 0,0:07:05.90,0:07:09.24,Default,,0,0,0,,[whimpering] He's a quiet man.\NI swear that's all I know.
+Dialogue: 0,0:07:09.82,0:07:12.41,Default,,0,0,0,,What is his name?
+Dialogue: 0,0:07:12.90,0:07:15.32,Default,,0,0,0,,[shakily] He-- He has no name.
+Dialogue: 0,0:07:15.82,0:07:19.57,Default,,0,0,0,,[priest] Some say you can see better\Nwhen you are stressed.
+Dialogue: 0,0:07:20.08,0:07:23.13,Default,,0,0,0,,That you can see his almighty presence.
+Dialogue: 0,0:07:23.21,0:07:24.96,Default,,0,0,0,,Can you see it?
+Dialogue: 0,0:07:25.46,0:07:27.34,Default,,0,0,0,,[man groaning]
+Dialogue: 0,0:07:27.42,0:07:28.50,Default,,0,0,0,,-[crunching]\N-[grunts]
+Dialogue: 0,0:07:32.72,0:07:34.39,Default,,0,0,0,,That's it.
+Dialogue: 0,0:07:36.60,0:07:38.23,Default,,0,0,0,,Now you can see.
+Dialogue: 0,0:07:39.60,0:07:43.40,Default,,0,0,0,,Why don't we just kill the girl?\NIt would make things a lot easier.
+Dialogue: 0,0:07:43.48,0:07:48.03,Default,,0,0,0,,No, the girl is key to controlling\NEurope and the Catholic Church.
+Dialogue: 0,0:07:48.61,0:07:51.65,Default,,0,0,0,,We are close to achieving real power.
+Dialogue: 0,0:07:57.37,0:07:58.21,Default,,0,0,0,,[gasps softly]
+Dialogue: 0,0:08:02.62,0:08:03.45,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:08:09.04,0:08:10.92,Default,,0,0,0,,[groans softly]
+Dialogue: 0,0:08:19.30,0:08:21.18,Default,,0,0,0,,[panting]
+Dialogue: 0,0:08:21.26,0:08:23.47,Default,,0,0,0,,What happened? Where's my mother?
+Dialogue: 0,0:08:26.81,0:08:29.44,Default,,0,0,0,,[gentle electronic music plays]
+Dialogue: 0,0:08:32.57,0:08:33.99,Default,,0,0,0,,[Saki] Yassan.
+Dialogue: 0,0:08:34.07,0:08:36.36,Default,,0,0,0,,Why won't you tell me where my mother is?
+Dialogue: 0,0:08:37.78,0:08:39.87,Default,,0,0,0,,I do not know where your mother is.
+Dialogue: 0,0:08:39.95,0:08:42.20,Default,,0,0,0,,I lost her\Nduring the fray with those people.
+Dialogue: 0,0:08:42.70,0:08:45.29,Default,,0,0,0,,Do you remember\Nwhat happened after they attacked us?
+Dialogue: 0,0:08:45.37,0:08:47.46,Default,,0,0,0,,There was a light. You remember it?
+Dialogue: 0,0:08:47.96,0:08:49.17,Default,,0,0,0,,No.
+Dialogue: 0,0:08:50.09,0:08:54.64,Default,,0,0,0,,I just remember feeling helpless\Nand wanting the fighting to stop.
+Dialogue: 0,0:08:54.71,0:08:56.17,Default,,0,0,0,,[Yasuke sighs]
+Dialogue: 0,0:08:57.13,0:08:59.84,Default,,0,0,0,,Did your mother\Never tell you where you came from?
+Dialogue: 0,0:08:59.93,0:09:00.76,Default,,0,0,0,,[Saki] Why?
+Dialogue: 0,0:09:03.10,0:09:05.44,Default,,0,0,0,,The past, it informs our future.
+Dialogue: 0,0:09:06.73,0:09:09.40,Default,,0,0,0,,-[crickets chirping]\N-[owl hooting]
+Dialogue: 0,0:09:24.49,0:09:29.29,Default,,0,0,0,,The full might of Lord Oda Nobunaga's\Nforces can gather at a moment's notice,
+Dialogue: 0,0:09:29.37,0:09:31.29,Default,,0,0,0,,ready to descend upon your people.
+Dialogue: 0,0:09:31.88,0:09:37.30,Default,,0,0,0,,But my lord sends his seven samurai\Ninstead, as a sign of respect.
+Dialogue: 0,0:09:37.38,0:09:39.72,Default,,0,0,0,,Surrender your two castles now,
+Dialogue: 0,0:09:39.80,0:09:42.93,Default,,0,0,0,,and perhaps my lord\Nwill show mercy upon your people.
+Dialogue: 0,0:09:48.06,0:09:50.69,Default,,0,0,0,,[Iga general] I only see five samurai.
+Dialogue: 0,0:09:50.77,0:09:51.69,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:09:51.77,0:09:55.48,Default,,0,0,0,,[Iga general] The way of the samurai\Nis the purest form of Japanese culture.
+Dialogue: 0,0:09:55.57,0:09:59.78,Default,,0,0,0,,Oda Nobunaga insults our culture\Nwhen he allows a woman and a slave
+Dialogue: 0,0:09:59.86,0:10:03.07,Default,,0,0,0,,to bear the titles\Nreserved for Japanese men.
+Dialogue: 0,0:10:03.16,0:10:05.70,Default,,0,0,0,,He doesn't deserve to bear the title.
+Dialogue: 0,0:10:05.79,0:10:09.46,Default,,0,0,0,,Send over your Black samurai,\Nand I will show you.
+Dialogue: 0,0:10:10.75,0:10:11.79,Default,,0,0,0,,Wait here.
+Dialogue: 0,0:10:11.88,0:10:13.84,Default,,0,0,0,,The Black samurai you shall have.
+Dialogue: 0,0:10:17.26,0:10:19.55,Default,,0,0,0,,[Natsumaru] What happened?\NDid they surrender?
+Dialogue: 0,0:10:20.05,0:10:22.55,Default,,0,0,0,,-They did not.\N-[Natsumaru] What did they say?
+Dialogue: 0,0:10:23.05,0:10:25.30,Default,,0,0,0,,They wish to settle this the old way.
+Dialogue: 0,0:10:26.10,0:10:27.69,Default,,0,0,0,,You against him.
+Dialogue: 0,0:10:27.77,0:10:29.27,Default,,0,0,0,,And you agreed to this?
+Dialogue: 0,0:10:29.35,0:10:32.31,Default,,0,0,0,,Nobunaga does not respect the old ways.
+Dialogue: 0,0:10:32.40,0:10:33.69,Default,,0,0,0,,These people do.
+Dialogue: 0,0:10:33.77,0:10:36.73,Default,,0,0,0,,They will not surrender\Nto people like you or him.
+Dialogue: 0,0:10:36.82,0:10:40.49,Default,,0,0,0,,To most, you will always be a servant,
+Dialogue: 0,0:10:40.57,0:10:42.70,Default,,0,0,0,,no matter what armor you wear.
+Dialogue: 0,0:10:51.41,0:10:52.62,Default,,0,0,0,,[horse nickers]
+Dialogue: 0,0:11:02.63,0:11:04.13,Default,,0,0,0,,[horse neighs]
+Dialogue: 0,0:11:04.22,0:11:06.26,Default,,0,0,0,,Lay down your weapons.
+Dialogue: 0,0:11:06.35,0:11:08.56,Default,,0,0,0,,Lord Nobunaga accepts your surrender.
+Dialogue: 0,0:11:09.27,0:11:11.19,Default,,0,0,0,,Your lives will be spared.
+Dialogue: 0,0:11:11.27,0:11:12.90,Default,,0,0,0,,On this, you have my word.
+Dialogue: 0,0:11:12.98,0:11:15.53,Default,,0,0,0,,[Iga general]\NThis slave speaks for Nobunaga?
+Dialogue: 0,0:11:15.61,0:11:19.07,Default,,0,0,0,,This unification\Nwill not be welcomed by the Iga Clan.
+Dialogue: 0,0:11:19.15,0:11:22.45,Default,,0,0,0,,I will send him back\Nto Nobunaga with a severed head.
+Dialogue: 0,0:11:22.53,0:11:26.78,Default,,0,0,0,,Maybe then your drunken leader\Nwill take our culture more seriously.
+Dialogue: 0,0:12:04.32,0:12:06.57,Default,,0,0,0,,[Iga general]\NNobunaga scoffs at tradition.
+Dialogue: 0,0:12:06.66,0:12:09.12,Default,,0,0,0,,He will not write his own history!
+Dialogue: 0,0:12:09.20,0:12:10.91,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:12:18.88,0:12:19.84,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:22.67,0:12:25.51,Default,,0,0,0,,[Iga general straining, grunting]
+Dialogue: 0,0:12:27.01,0:12:28.30,Default,,0,0,0,,[resounding clang]
+Dialogue: 0,0:12:28.39,0:12:29.31,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:12:29.39,0:12:31.43,Default,,0,0,0,,Kneel now, General.
+Dialogue: 0,0:12:31.51,0:12:35.56,Default,,0,0,0,,I do not wish to take your life.\NThere's no need for bloodshed.
+Dialogue: 0,0:12:35.64,0:12:36.81,Default,,0,0,0,,[doors opening]
+Dialogue: 0,0:12:36.90,0:12:39.82,Default,,0,0,0,,[doors creaking]
+Dialogue: 0,0:12:39.90,0:12:41.07,Default,,0,0,0,,[swords clattering]
+Dialogue: 0,0:12:41.15,0:12:44.07,Default,,0,0,0,,-[grunting softly]\N-[rhythmic electronic music plays]
+Dialogue: 0,0:12:44.15,0:12:45.82,Default,,0,0,0,,[horse neighs]
+Dialogue: 0,0:12:45.90,0:12:48.57,Default,,0,0,0,,[Mitsuhide] There will be\Nno interference from you, woman.
+Dialogue: 0,0:12:48.66,0:12:51.21,Default,,0,0,0,,Let them finish the old way.
+Dialogue: 0,0:12:51.28,0:12:53.20,Default,,0,0,0,,-[music stops]\N-[men breathing heavily]
+Dialogue: 0,0:12:58.21,0:13:00.59,Default,,0,0,0,,-[music resumes]\N-[groaning]
+Dialogue: 0,0:13:01.34,0:13:02.51,Default,,0,0,0,,[men gasp]
+Dialogue: 0,0:13:03.25,0:13:04.08,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:05.30,0:13:08.09,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:20.48,0:13:22.69,Default,,0,0,0,,[gurgling, groaning]
+Dialogue: 0,0:13:22.77,0:13:25.15,Default,,0,0,0,,History will forget you!
+Dialogue: 0,0:13:25.74,0:13:27.16,Default,,0,0,0,,[general shouts]
+Dialogue: 0,0:13:30.78,0:13:31.70,Default,,0,0,0,,[thud]
+Dialogue: 0,0:13:38.04,0:13:38.92,Default,,0,0,0,,[thud]
+Dialogue: 0,0:13:51.64,0:13:52.72,Default,,0,0,0,,[metal clinking]
+Dialogue: 0,0:14:02.23,0:14:04.44,Default,,0,0,0,,There was no honor to be had here.
+Dialogue: 0,0:14:04.52,0:14:06.44,Default,,0,0,0,,Only pain and blood.
+Dialogue: 0,0:14:07.03,0:14:08.95,Default,,0,0,0,,[fire crackling]
+Dialogue: 0,0:14:09.03,0:14:11.03,Default,,0,0,0,,[crickets chirping]
+Dialogue: 0,0:14:13.28,0:14:15.28,Default,,0,0,0,,[birds chirping]
+Dialogue: 0,0:14:21.00,0:14:22.42,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:14:23.54,0:14:26.21,Default,,0,0,0,,This area is highly susceptible\Nto forest fires.
+Dialogue: 0,0:14:26.30,0:14:27.55,Default,,0,0,0,,[woman] Maybe it should burn.
+Dialogue: 0,0:14:27.63,0:14:29.55,Default,,0,0,0,,I'm going to get a crick in my neck
+Dialogue: 0,0:14:29.63,0:14:32.05,Default,,0,0,0,,if I have to look at you\Nup in a tree again.
+Dialogue: 0,0:14:32.14,0:14:34.31,Default,,0,0,0,,[woman] I like to see\Nthings in all directions.
+Dialogue: 0,0:14:34.89,0:14:37.56,Default,,0,0,0,,One day, everything will burn.
+Dialogue: 0,0:14:38.14,0:14:40.10,Default,,0,0,0,,No place will be safe.
+Dialogue: 0,0:14:40.18,0:14:42.39,Default,,0,0,0,,[sniffs] The girl was here.
+Dialogue: 0,0:14:42.48,0:14:44.15,Default,,0,0,0,,Left not too long ago.
+Dialogue: 0,0:14:45.86,0:14:48.70,Default,,0,0,0,,There's something else. He was here.
+Dialogue: 0,0:14:48.78,0:14:50.32,Default,,0,0,0,,The boatsman.
+Dialogue: 0,0:14:51.15,0:14:53.07,Default,,0,0,0,,[music thuds ominously]
+Dialogue: 0,0:14:57.16,0:14:59.16,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:15:01.08,0:15:02.71,Default,,0,0,0,,Why did you bring me back here?
+Dialogue: 0,0:15:02.79,0:15:06.46,Default,,0,0,0,,We need to get to the doctor.\NHe will know what to do.
+Dialogue: 0,0:15:06.54,0:15:08.50,Default,,0,0,0,,[Yasuke] Do you know who the doctor is?
+Dialogue: 0,0:15:09.05,0:15:12.09,Default,,0,0,0,,No.\N[Yasuke] Do you know where the doctor is?
+Dialogue: 0,0:15:12.63,0:15:13.46,Default,,0,0,0,,No.
+Dialogue: 0,0:15:13.55,0:15:15.59,Default,,0,0,0,,[Yasuke]\NYour mother is the only one who knows
+Dialogue: 0,0:15:15.68,0:15:17.22,Default,,0,0,0,,who this doctor is and where to go.
+Dialogue: 0,0:15:18.06,0:15:19.02,Default,,0,0,0,,And she's gone.
+Dialogue: 0,0:15:19.56,0:15:22.52,Default,,0,0,0,,So, we go find her\Nso she can lead us to the doctor.
+Dialogue: 0,0:15:22.60,0:15:24.77,Default,,0,0,0,,You gave your word, Yassan.
+Dialogue: 0,0:15:25.86,0:15:28.70,Default,,0,0,0,,[Yasuke] Your mother did not survive\Nthe encounter on the river.
+Dialogue: 0,0:15:28.78,0:15:30.32,Default,,0,0,0,,-[gasps]\N-[Yasuke] I'm sorry.
+Dialogue: 0,0:15:33.45,0:15:34.87,Default,,0,0,0,,[crying]
+Dialogue: 0,0:15:38.70,0:15:40.87,Default,,0,0,0,,[panting]
+Dialogue: 0,0:15:44.46,0:15:45.75,Default,,0,0,0,,No! [cries]
+Dialogue: 0,0:15:45.83,0:15:47.50,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:16:07.69,0:16:08.86,Default,,0,0,0,,[man chuckling]
+Dialogue: 0,0:16:08.94,0:16:10.02,Default,,0,0,0,,[overlapping chatter]
+Dialogue: 0,0:16:10.11,0:16:11.15,Default,,0,0,0,,[man] Cheers.
+Dialogue: 0,0:16:14.61,0:16:15.78,Default,,0,0,0,,No pun intended.
+Dialogue: 0,0:16:21.91,0:16:23.29,Default,,0,0,0,,[Natsumaru] Smile.
+Dialogue: 0,0:16:23.87,0:16:26.25,Default,,0,0,0,,You're the man who slayed an Iga general.
+Dialogue: 0,0:16:26.33,0:16:30.33,Default,,0,0,0,,Nobunaga celebrates your victory\Nwhile you sit here in your sorrow.
+Dialogue: 0,0:16:30.88,0:16:31.88,Default,,0,0,0,,Why?
+Dialogue: 0,0:16:31.96,0:16:33.21,Default,,0,0,0,,[Yasuke groans softly]
+Dialogue: 0,0:16:33.30,0:16:36.55,Default,,0,0,0,,Death is a part of conflict.\NIt doesn't mean I have to enjoy it.
+Dialogue: 0,0:16:37.30,0:16:42.31,Default,,0,0,0,,Why are you here with me in this sorrow\Ninstead of out enjoying the festivities?
+Dialogue: 0,0:16:42.39,0:16:47.19,Default,,0,0,0,,Celebrations are a part of victory.\NNo one said I had to enjoy them.
+Dialogue: 0,0:16:50.27,0:16:54.23,Default,,0,0,0,,Do you believe\Nin Nobunaga's quest to unify Japan?
+Dialogue: 0,0:16:54.94,0:16:58.69,Default,,0,0,0,,[Yasuke] Yes. I believe there are those\Nwho wish to be left alone,
+Dialogue: 0,0:16:58.78,0:17:01.66,Default,,0,0,0,,but a united country\Nis a country free of war.
+Dialogue: 0,0:17:01.74,0:17:03.70,Default,,0,0,0,,[Natsumaru] Unity is not freedom.
+Dialogue: 0,0:17:03.79,0:17:06.25,Default,,0,0,0,,Culture has us trade\None ruler for another.
+Dialogue: 0,0:17:06.33,0:17:10.04,Default,,0,0,0,,All we really have\Nin this world is our individual loyalties.
+Dialogue: 0,0:17:10.13,0:17:12.55,Default,,0,0,0,,That is the way of the samurai.
+Dialogue: 0,0:17:13.13,0:17:15.42,Default,,0,0,0,,And our actions\Nagainst the Iga Clan allowed
+Dialogue: 0,0:17:15.51,0:17:18.68,Default,,0,0,0,,for the slaughter\Nof innocent women and children.
+Dialogue: 0,0:17:21.01,0:17:24.68,Default,,0,0,0,,[scoffs] A complete victory\Nfor a noble lord.
+Dialogue: 0,0:17:26.64,0:17:28.68,Default,,0,0,0,,[gong clangs]
+Dialogue: 0,0:17:44.04,0:17:47.38,Default,,0,0,0,,[Nobunaga]\NWe are in reach of the very objective
+Dialogue: 0,0:17:47.46,0:17:50.80,Default,,0,0,0,,we set out to accomplish\Nall those years ago.
+Dialogue: 0,0:17:50.88,0:17:56.22,Default,,0,0,0,,My only wish is that they join us\Nas we write our own history.
+Dialogue: 0,0:17:56.30,0:17:59.43,Default,,0,0,0,,A better Japan. A greater Japan.
+Dialogue: 0,0:17:59.51,0:18:02.85,Default,,0,0,0,,United together,\Nstronger than ever before.
+Dialogue: 0,0:18:02.93,0:18:07.23,Default,,0,0,0,,Free to do whatever you want,\Nwith whomever you want.
+Dialogue: 0,0:18:07.81,0:18:09.23,Default,,0,0,0,,[groans softly]
+Dialogue: 0,0:18:09.31,0:18:10.85,Default,,0,0,0,,[Nobunaga] Yasuke!
+Dialogue: 0,0:18:10.94,0:18:12.11,Default,,0,0,0,,Come, my son.
+Dialogue: 0,0:18:12.19,0:18:13.86,Default,,0,0,0,,-[grunts]\N-[gasps]
+Dialogue: 0,0:18:21.45,0:18:22.54,Default,,0,0,0,,[suppressed grunting]
+Dialogue: 0,0:18:29.21,0:18:31.34,Default,,0,0,0,,I am proud of you.
+Dialogue: 0,0:18:31.42,0:18:33.88,Default,,0,0,0,,Let us celebrate\NYasuke's victory with a drink.
+Dialogue: 0,0:18:34.54,0:18:36.13,Default,,0,0,0,,To Yasuke.
+Dialogue: 0,0:18:41.72,0:18:44.39,Default,,0,0,0,,Ranmaru. Come.
+Dialogue: 0,0:18:44.47,0:18:46.39,Default,,0,0,0,,[liquid sloshing]
+Dialogue: 0,0:18:52.40,0:18:55.15,Default,,0,0,0,,[Mitsuhide] You are not one of us,\Nand yet he treats you as so.
+Dialogue: 0,0:18:55.23,0:18:57.48,Default,,0,0,0,,Even better than his own sons.
+Dialogue: 0,0:18:58.11,0:19:01.03,Default,,0,0,0,,Servants will always be servants.\NThat is our way.
+Dialogue: 0,0:19:01.65,0:19:02.90,Default,,0,0,0,,The old way.
+Dialogue: 0,0:19:03.49,0:19:06.70,Default,,0,0,0,,Perhaps the old way\Nshould be left in the past.
+Dialogue: 0,0:19:08.49,0:19:10.70,Default,,0,0,0,,Perhaps I too belong in the past.
+Dialogue: 0,0:19:11.37,0:19:14.67,Default,,0,0,0,,Back when things\Nwere straightforward and simple.
+Dialogue: 0,0:19:19.30,0:19:21.30,Default,,0,0,0,,[slurping]
+Dialogue: 0,0:19:21.80,0:19:23.09,Default,,0,0,0,,[sighs deeply]
+Dialogue: 0,0:19:30.68,0:19:32.60,Default,,0,0,0,,[man groans timidly]
+Dialogue: 0,0:19:34.56,0:19:38.23,Default,,0,0,0,,Well, there he is. As I live and breathe.
+Dialogue: 0,0:19:38.73,0:19:41.48,Default,,0,0,0,,The, uh, Black warrior.
+Dialogue: 0,0:19:41.57,0:19:43.57,Default,,0,0,0,,Fresh water, if you have it.
+Dialogue: 0,0:19:47.41,0:19:48.41,Default,,0,0,0,,Mm.
+Dialogue: 0,0:19:51.20,0:19:52.16,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:19:52.83,0:19:54.50,Default,,0,0,0,,[muted, suspenseful music plays]
+Dialogue: 0,0:19:56.08,0:20:00.42,Default,,0,0,0,,Business brings me to Japan,\Nas I assume it did you.
+Dialogue: 0,0:20:01.26,0:20:03.47,Default,,0,0,0,,I am a servant of the church,
+Dialogue: 0,0:20:03.55,0:20:06.89,Default,,0,0,0,,sent here on a grave mission\Nto save the people.
+Dialogue: 0,0:20:06.97,0:20:12.27,Default,,0,0,0,,We have a prophecy\Nthat a special child will one day come.
+Dialogue: 0,0:20:12.77,0:20:14.19,Default,,0,0,0,,And with my guidance,
+Dialogue: 0,0:20:14.27,0:20:18.61,Default,,0,0,0,,the child will help me bring\Npeace and order to my land.
+Dialogue: 0,0:20:19.19,0:20:24.53,Default,,0,0,0,,I have been here many years,\Nsearching for this child.
+Dialogue: 0,0:20:25.03,0:20:26.24,Default,,0,0,0,,And guess what?
+Dialogue: 0,0:20:28.32,0:20:29.49,Default,,0,0,0,,I found her.
+Dialogue: 0,0:20:29.99,0:20:31.12,Default,,0,0,0,,But she was sick.
+Dialogue: 0,0:20:31.62,0:20:34.75,Default,,0,0,0,,She needed a woman to take care of her.
+Dialogue: 0,0:20:35.50,0:20:40.17,Default,,0,0,0,,But one day, that woman, whom I trusted,
+Dialogue: 0,0:20:40.25,0:20:44.00,Default,,0,0,0,,became a thief in the night\Nand stole the child from me.
+Dialogue: 0,0:20:44.59,0:20:48.76,Default,,0,0,0,,Now I've learned\Nyou've come across that same woman.
+Dialogue: 0,0:20:48.84,0:20:53.43,Default,,0,0,0,,I don't know what she's told you,\Nbut she cannot be trusted.
+Dialogue: 0,0:20:53.93,0:20:57.52,Default,,0,0,0,,Her lies and deceit\Nhave brought me great pain.
+Dialogue: 0,0:20:57.60,0:21:00.85,Default,,0,0,0,,You can go home. I can go home.
+Dialogue: 0,0:21:01.61,0:21:03.86,Default,,0,0,0,,Just tell me where the child is.
+Dialogue: 0,0:21:05.40,0:21:06.23,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:21:06.74,0:21:09.74,Default,,0,0,0,,A servant of the church\Nwho wants to lead his people?
+Dialogue: 0,0:21:09.82,0:21:11.15,Default,,0,0,0,,[priest] Yes.
+Dialogue: 0,0:21:11.24,0:21:14.95,Default,,0,0,0,,Yet the idea of servanthood itself\Nis to submit and support.
+Dialogue: 0,0:21:15.04,0:21:18.09,Default,,0,0,0,,One must serve before he can lead.
+Dialogue: 0,0:21:18.17,0:21:20.67,Default,,0,0,0,,That is the natural progression of things.
+Dialogue: 0,0:21:20.75,0:21:24.75,Default,,0,0,0,,"Never lacking in zeal,\Nbut keep your spiritual fervor,
+Dialogue: 0,0:21:24.84,0:21:26.01,Default,,0,0,0,,serving the Lord."
+Dialogue: 0,0:21:26.72,0:21:28.56,Default,,0,0,0,,Romans 12:11.
+Dialogue: 0,0:21:28.63,0:21:32.13,Default,,0,0,0,,I've learned over time,\Nservants will always be servants.
+Dialogue: 0,0:21:32.93,0:21:34.14,Default,,0,0,0,,That's the old way.
+Dialogue: 0,0:21:35.06,0:21:37.44,Default,,0,0,0,,Perhaps you'd be wise to learn the same.
+Dialogue: 0,0:21:38.02,0:21:39.52,Default,,0,0,0,,Where is the child?
+Dialogue: 0,0:21:43.07,0:21:45.03,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:21:45.74,0:21:49.99,Default,,0,0,0,,-He will reveal all soon enough.\N-[music intensifies ominously]
+Dialogue: 0,0:21:52.33,0:21:54.75,Default,,0,0,0,,-I need him alive.\N-[robot grunting]
+Dialogue: 0,0:21:55.66,0:21:59.00,Default,,0,0,0,,Sorry, Boss.\NI'm just having a little trouble.
+Dialogue: 0,0:21:59.75,0:22:00.88,Default,,0,0,0,,Hurry up.
+Dialogue: 0,0:22:00.96,0:22:03.63,Default,,0,0,0,,Before, no trouble.
+Dialogue: 0,0:22:03.71,0:22:06.88,Default,,0,0,0,,Now we want trouble, Chernyy.
+Dialogue: 0,0:22:06.96,0:22:10.34,Default,,0,0,0,,And payback for breaking my nose!
+Dialogue: 0,0:22:11.34,0:22:12.72,Default,,0,0,0,,[shouting]
+Dialogue: 0,0:22:14.60,0:22:16.52,Default,,0,0,0,,Boss wants him alive, right?
+Dialogue: 0,0:22:18.93,0:22:20.68,Default,,0,0,0,,[grunts, shouts]
+Dialogue: 0,0:22:22.69,0:22:23.52,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:22:23.61,0:22:25.03,Default,,0,0,0,,[people murmuring]
+Dialogue: 0,0:22:30.61,0:22:31.78,Default,,0,0,0,,[growls]
+Dialogue: 0,0:22:34.24,0:22:35.41,Default,,0,0,0,,Initiating stun mode.
+Dialogue: 0,0:22:35.49,0:22:37.16,Default,,0,0,0,,[blaster whirring, fires]
+Dialogue: 0,0:22:37.24,0:22:39.16,Default,,0,0,0,,[explosion rumbling]
+Dialogue: 0,0:22:46.38,0:22:47.59,Default,,0,0,0,,[Yasuke grunting]
+Dialogue: 0,0:22:50.34,0:22:52.01,Default,,0,0,0,,-[growls]\N-[grunts]
+Dialogue: 0,0:22:54.93,0:22:57.35,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:23:05.48,0:23:07.86,Default,,0,0,0,,-[woman chuckles]\N-[crackling]
+Dialogue: 0,0:23:07.94,0:23:09.07,Default,,0,0,0,,[robot] Oh, no.
+Dialogue: 0,0:23:10.15,0:23:13.28,Default,,0,0,0,,-[whirring]\N-[robot] Uh-oh.
+Dialogue: 0,0:23:13.36,0:23:14.86,Default,,0,0,0,,-[blaster fires]\N-[crashing]
+Dialogue: 0,0:23:15.70,0:23:17.91,Default,,0,0,0,,[blaster firing]
+Dialogue: 0,0:23:32.51,0:23:34.93,Default,,0,0,0,,-[clanging]\N-[powering down]
+Dialogue: 0,0:23:41.02,0:23:41.86,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:23:49.86,0:23:50.86,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:23:56.57,0:23:57.78,Default,,0,0,0,,[groans]
+Dialogue: 0,0:23:59.79,0:24:01.21,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:24:03.00,0:24:04.75,Default,,0,0,0,,[growling]
+Dialogue: 0,0:24:07.50,0:24:09.00,Default,,0,0,0,,-[roars]\N-[grunts]
+Dialogue: 0,0:24:11.09,0:24:12.76,Default,,0,0,0,,[Yasuke shouting]
+Dialogue: 0,0:24:16.97,0:24:18.72,Default,,0,0,0,,[blaster whirring, fires]
+Dialogue: 0,0:24:28.15,0:24:29.40,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:24:30.27,0:24:32.19,Default,,0,0,0,,[coughs, groaning]
+Dialogue: 0,0:24:44.96,0:24:46.63,Default,,0,0,0,,I like you, old man.
+Dialogue: 0,0:24:54.05,0:24:55.55,Default,,0,0,0,,[footsteps approaching]
+Dialogue: 0,0:24:58.72,0:25:02.10,Default,,0,0,0,,Salvation awaits.
+Dialogue: 0,0:25:02.18,0:25:03.14,Default,,0,0,0,,[crunch]
+Dialogue: 0,0:25:04.89,0:25:07.14,Default,,0,0,0,,["Between Memories"\Nby Flying Lotus playing]
+Dialogue: 0,0:25:25.20,0:25:26.79,Default,,0,0,0,,[girl laughing]
+Dialogue: 0,0:25:26.87,0:25:30.25,Default,,0,0,0,,♪ I want in, not waiting ♪
+Dialogue: 0,0:25:30.75,0:25:32.88,Default,,0,0,0,,♪ We're out to leave now ♪
+Dialogue: 0,0:25:32.96,0:25:37.13,Default,,0,0,0,,♪ Don't worry 'bout the weather\NWe're setting out together ♪
+Dialogue: 0,0:25:37.63,0:25:40.84,Default,,0,0,0,,♪ I want in, not waiting ♪
+Dialogue: 0,0:25:41.43,0:25:43.56,Default,,0,0,0,,♪ We're out to leave now ♪
+Dialogue: 0,0:25:43.64,0:25:48.06,Default,,0,0,0,,♪ Don't worry 'bout the weather\NWe're setting out together ♪
+Dialogue: 0,0:25:48.56,0:25:50.56,Default,,0,0,0,,[female vocalizing]
+Dialogue: 0,0:25:53.61,0:25:55.03,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:25:56.69,0:25:59.19,Default,,0,0,0,,-[female vocalizing]\N-♪ Come on ♪
+Dialogue: 0,0:26:06.95,0:26:08.83,Default,,0,0,0,,[girl laughing]
+Dialogue: 0,0:26:08.91,0:26:10.12,Default,,0,0,0,,♪ Come on ♪
+Dialogue: 0,0:26:13.59,0:26:15.59,Default,,0,0,0,,[girl laughing]
